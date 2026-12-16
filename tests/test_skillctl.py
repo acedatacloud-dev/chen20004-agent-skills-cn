@@ -29,5 +29,18 @@ class SkillctlTest(unittest.TestCase):
             self.assertEqual(rc, 1)  # refuses to overwrite without --force
 
 
+class UpdateTest(unittest.TestCase):
+    def test_update_requires_existing_install(self):
+        skills = skillctl.load_catalog()
+        with tempfile.TemporaryDirectory() as tmp:
+            args = Namespace(name="pc_build_config", to=tmp, force=False)
+            self.assertEqual(skillctl.cmd_update(skills, args), 1)
+            self.assertEqual(skillctl.cmd_install(skills, args), 0)
+            marker = Path(tmp) / "pc_build_config" / "stale.txt"
+            marker.write_text("old")
+            self.assertEqual(skillctl.cmd_update(skills, args), 0)
+            self.assertFalse(marker.exists())
+            self.assertTrue((Path(tmp) / "pc_build_config" / "SKILL.md").exists())
+
 if __name__ == "__main__":
     unittest.main()
