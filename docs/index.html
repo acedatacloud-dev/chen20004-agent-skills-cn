@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent Skills CN — 52 个 AI Agent 技能</title>
+<meta name="description" content="面向中文用户的 AI Agent 技能合集：短视频创作、研究写作、理财、健康、旅行、办公自动化与游戏排查，附安装工具与校验 CI。">
+<style>
+body{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;margin:0;background:#0d1117;color:#e6edf3}
+main{max-width:820px;margin:0 auto;padding:64px 24px}
+h1{font-size:44px;margin:0 0 12px}.sub{color:#58a6ff;font-size:20px}
+p{line-height:1.7;color:#c9d1d9}code{background:#161b22;padding:2px 6px;border-radius:6px}
+pre{background:#161b22;padding:16px;border-radius:8px;overflow:auto}
+a{color:#58a6ff}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:32px 0}
+.card{background:#161b22;border:1px solid #30363d;border-radius:10px;padding:18px}
+</style>
+</head>
+<body><main>
+<h1>Agent Skills CN</h1>
+<p class="sub">52 个面向中文用户的 AI Agent 技能</p>
+<p>每个技能是一个自包含目录：<code>SKILL.md</code> 写清触发场景、输入、工作流、检查清单与交付标准；<code>skill.yaml</code> 提供机器可读索引。覆盖短视频创作、研究写作、理财、健康、旅行、办公自动化与游戏 mod 排查，可适配 Muse、Codex、Claude Code 等 Agent 环境。</p>
+<pre>git clone https://github.com/chen20004/agent-skills-cn.git
+cd agent-skills-cn
+python3 tools/skillctl.py list
+python3 tools/skillctl.py install pc_build_config --to ~/.agent/skills</pre>
+<div class="grid">
+<div class="card"><strong>安装工具</strong><p>skillctl 列出、搜索、查看与安装技能，防覆盖保护。</p></div>
+<div class="card"><strong>结构校验</strong><p>校验器 + 单元测试 + GitHub Actions CI，每次提交自动检查。</p></div>
+<div class="card"><strong>来源透明</strong><p>改编自公开项目的方法保留来源链接，汇总于 ATTRIBUTION.md。</p></div>
+<div class="card"><strong>每日维护</strong><p>每天一件实质改进：新技能、示例、工具或文档。</p></div>
+</div>
+<p><a href="https://github.com/chen20004/agent-skills-cn">GitHub 仓库</a> ·
+<a href="https://github.com/chen20004/agent-skills-cn/blob/main/docs/getting-started.md">快速开始</a> ·
+<a href="https://github.com/chen20004/agent-skills-cn/releases">发布版</a> · MIT License</p>
+</main></body></html>
