@@ -1,0 +1,4 @@
+name: "xiaohongshu_ops"
+title: "Xiaohongshu Operations"
+description: "Analyse the Xiaohongshu home feed and an account, generate publishable topic ideas, replicate viral notes and run comment replies in the account voice."
+category: "Work and knowledge"

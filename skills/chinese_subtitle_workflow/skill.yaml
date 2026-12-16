@@ -1,0 +1,4 @@
+name: "chinese_subtitle_workflow"
+title: "Chinese Subtitle Workflow"
+description: "Produce accurate Chinese subtitles for a short video from its narration script, with timing and proofing checks."
+category: "Work and knowledge"

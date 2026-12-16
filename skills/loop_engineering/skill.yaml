@@ -1,0 +1,4 @@
+name: "loop_engineering"
+title: "Loop Engineering"
+description: "Design guardrailed agentic loops from five patterns, with stop conditions, caps and a separate evaluator, built on cron jobs and subagents."
+category: "Work and knowledge"

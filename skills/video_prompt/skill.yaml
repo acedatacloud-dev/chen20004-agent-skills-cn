@@ -1,0 +1,4 @@
+name: "video_prompt"
+title: "Video Prompt"
+description: "Write a tight, model-aware motion prompt for AI video generation (Veo 3.1, Sora 2, Kling 3.0, Runway Gen-4, Luma, Pika, Hailuo, Wan, Seedance) for text-to-video, image-to-video, video-to-video, extend and multi-shot, with beat structure, camera vocabulary and audio blocks. Prompt-only by default; it does not generate the video itself."
+category: "Work and knowledge"

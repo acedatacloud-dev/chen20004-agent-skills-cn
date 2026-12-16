@@ -1,0 +1,4 @@
+name: "debate_dual_review"
+title: "Debate and Dual Blind Review"
+description: "Settle a choice with two blind subagent sides that argue and cross check each other, then decide on verified evidence."
+category: "Work and knowledge"

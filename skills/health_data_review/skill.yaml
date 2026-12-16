@@ -1,0 +1,4 @@
+name: "health_data_review"
+title: "Health Data Review"
+description: "Take a daily health snapshot from Apple Health or Health Connect, read it against a baseline, and plan the next week."
+category: "Health and fitness"

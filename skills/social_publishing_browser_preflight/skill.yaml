@@ -1,0 +1,4 @@
+name: "social_publishing_browser_preflight"
+title: "Social Publishing Browser Preflight"
+description: "Verify the signed-in account and preserve the exact approved post before a browser publish, so an expired login stops the run early instead of failing mid-publish."
+category: "Business"

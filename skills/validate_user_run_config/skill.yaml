@@ -1,0 +1,4 @@
+name: "validate_user_run_config"
+title: "Validate User Run Config"
+description: "Validate a config, key binding or script file before the user runs it on their own machine, so duplicate bindings, native and mod key collisions and unverified mappings are caught before delivery."
+category: "Work and knowledge"

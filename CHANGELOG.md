@@ -1,0 +1,12 @@
+# Changelog
+
+## Unreleased
+
+- 新增 `tools/skillctl.py`：列出、搜索、查看与安装技能。
+- 新增 `catalog.json` 机器可读索引，校验工具同步检查其与技能目录一致。
+- 新增英文 README、快速开始/编写指南/FAQ 文档、3 个 worked examples、ROADMAP、SECURITY 与 issue/PR 模板。
+
+## v0.1.0 — 2026-12-16
+
+- 首个公开版本：51 个 Agent 技能，覆盖创作、研究、理财、健康、旅行与办公自动化。
+- 新增 `tools/validate_skills.py` 结构校验工具与单元测试，CI 自动运行。
