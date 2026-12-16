@@ -1,6 +1,6 @@
 # Agent Skills CN
 
-A collection of 51 AI agent skills for Chinese-speaking users,
+A collection of 52 AI agent skills for Chinese-speaking users,
 covering short-video creation, research and writing, personal finance, health,
 travel and office automation.
 

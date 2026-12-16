@@ -1,7 +1,7 @@
 {
   "name": "agent-skills-cn",
   "version": "0.1.0",
-  "skill_count": 51,
+  "skill_count": 52,
   "skills": [
     {
       "name": "ashare_research",
@@ -86,6 +86,13 @@
       "description": "Discover and install agent skills for any task, by searching skills.sh and GitHub, verifying quality, and adapting the chosen skill to Muse.",
       "category": "Work and knowledge",
       "path": "skills/find_skills"
+    },
+    {
+      "name": "game_mod_troubleshooting",
+      "title": "Game Mod Troubleshooting",
+      "description": "Diagnose modded PC game crashes, shader stalls and broken key bindings from logs and configs, fixing one variable at a time with backups.",
+      "category": "Work and knowledge",
+      "path": "skills/game_mod_troubleshooting"
     },
     {
       "name": "grok_x_search",

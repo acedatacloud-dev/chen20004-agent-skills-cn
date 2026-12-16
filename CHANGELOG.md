@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- 新增技能 `game_mod_troubleshooting`：从日志与配置文件排查 mod 游戏崩溃、着色器卡顿与按键冲突，改前备份、逐项验证。技能总数 52。
+
 - 新增 `tools/skillctl.py`：列出、搜索、查看与安装技能。
 - 新增 `catalog.json` 机器可读索引，校验工具同步检查其与技能目录一致。
 - 新增英文 README、快速开始/编写指南/FAQ 文档、3 个 worked examples、ROADMAP、SECURITY 与 issue/PR 模板。
